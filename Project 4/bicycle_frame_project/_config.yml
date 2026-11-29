@@ -1,0 +1,8 @@
+title: Bicycle Frame Design Optimization
+description: PDE-constrained minimum-mass optimization of an aluminum bicycle frame
+theme: null
+markdown: kramdown
+kramdown:
+  math_engine: mathjax
+  input: GFM
+plugins: []
