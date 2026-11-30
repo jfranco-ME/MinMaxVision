@@ -103,22 +103,14 @@ The optimizer therefore removes material aggressively until the stress and botto
 
 ## 6. Sensitivities and adjoint method
 
-For a scalar response $J(d,u)$ subject to the state equation
-
-$$
-R(u,d)=0,
-$$
+For a scalar response $J(d,u)$ subject to the state equation $R(u,d)=0,$
 implicit differentiation gives
 
 $$
 R_u\frac{du}{dd}+R_d=0.
 $$
 
-Rather than computing one finite-difference solve for every design variable, the adjoint method introduces an adjoint variable $\lambda$ satisfying
-
-$$
-R_u^T\lambda = J_u^T,
-$$
+Rather than computing one finite-difference solve for every design variable, the adjoint method introduces an adjoint variable $\lambda$ satisfying $R_u^T\lambda = J_u^T,$
 so that the reduced gradient can be evaluated as
 
 $$
